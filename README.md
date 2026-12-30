@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://paulothedeveloper.github.io/mirage-app/"><img src="assets/banner-motion.gif" alt="Mirage: Um vídeo pronto, todas as redes" width="880" /></a>
+<a href="https://paulothedeveloper.github.io/Mirage-showcase/"><img src="assets/banner-motion.gif" alt="Mirage: Um vídeo pronto, todas as redes" width="880" /></a>
 
-**[Ver a vitrine animada](https://paulothedeveloper.github.io/mirage-app/)**
+**[Ver a vitrine animada](https://paulothedeveloper.github.io/Mirage-showcase/)**
 
 </div>
 
